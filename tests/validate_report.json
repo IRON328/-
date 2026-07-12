@@ -1,0 +1,96 @@
+{
+  "total_cases": 1000,
+  "parse": {
+    "unknown_items_total": 0,
+    "unknown_rate_pct": 0.0,
+    "error_cases": 0
+  },
+  "nutrition": {
+    "kcal_min": 119.0,
+    "kcal_max": 1260.0,
+    "kcal_avg": 703.8,
+    "fat_pct_avg": 34.1,
+    "carb_pct_avg": 44.0,
+    "protein_pct_avg": 21.9
+  },
+  "population": {
+    "糖尿病": {
+      "n": 221,
+      "ok": 6,
+      "warn": 20,
+      "bad": 195
+    },
+    "肾病": {
+      "n": 177,
+      "ok": 55,
+      "warn": 15,
+      "bad": 107
+    },
+    "高血压": {
+      "n": 188,
+      "ok": 79,
+      "warn": 19,
+      "bad": 90
+    },
+    "孕期": {
+      "n": 143,
+      "ok": 91,
+      "warn": 52,
+      "bad": 0
+    }
+  },
+  "swap": {
+    "糖尿病": {
+      "n": 221,
+      "hit": 214,
+      "hit_rate_pct": 96.8
+    },
+    "肾病": {
+      "n": 177,
+      "hit": 167,
+      "hit_rate_pct": 94.4
+    },
+    "高血压": {
+      "n": 188,
+      "hit": 90,
+      "hit_rate_pct": 47.9
+    },
+    "孕期": {
+      "n": 143,
+      "hit": 133,
+      "hit_rate_pct": 93.0
+    }
+  },
+  "edge": {
+    "samples": [
+      {
+        "sample": "牛肉(瘦,生) 200 炖",
+        "food_db_raw": false,
+        "quick_eval_resolve": false
+      },
+      {
+        "sample": "猪里脊(生) 150 炒",
+        "food_db_raw": true,
+        "quick_eval_resolve": true
+      },
+      {
+        "sample": "鸡腿肉(生) 120 烤",
+        "food_db_raw": true,
+        "quick_eval_resolve": true
+      },
+      {
+        "sample": "牛腩(生) 180 红烧",
+        "food_db_raw": true,
+        "quick_eval_resolve": true
+      },
+      {
+        "sample": "羊肉(瘦,生) 160 煮",
+        "food_db_raw": true,
+        "quick_eval_resolve": true
+      }
+    ],
+    "quick_eval_recognized": 4,
+    "quick_eval_recognized_rate_pct": 80.0
+  },
+  "errors": []
+}

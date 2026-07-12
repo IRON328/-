@@ -1,0 +1,16 @@
+{
+  "date": "2026-07-11",
+  "entries": [
+    {"meal": "早餐", "food": "鸡蛋", "grams": 100},
+    {"meal": "早餐", "food": "全麦面包", "grams": 80},
+    {"meal": "早餐", "food": "牛奶(全脂)", "grams": 250},
+    {"meal": "午餐", "food": "鸡胸肉(生)", "grams": 200},
+    {"meal": "午餐", "food": "糙米饭(熟)", "grams": 250},
+    {"meal": "午餐", "food": "西兰花", "grams": 150},
+    {"meal": "加餐", "food": "希腊酸奶(无脂)", "grams": 150},
+    {"meal": "加餐", "food": "蓝莓", "grams": 80},
+    {"meal": "晚餐", "food": "三文鱼", "grams": 150},
+    {"meal": "晚餐", "food": "红薯", "grams": 200},
+    {"meal": "晚餐", "food": "菠菜", "grams": 150}
+  ]
+}

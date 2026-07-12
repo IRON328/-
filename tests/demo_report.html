@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>饮食分析报告 · 晚餐</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#1f2933;--muted:#64748b;--line:#e2e8f0;
+  --brand:#16a34a;--warn:#d97706;--bad:#ef4444;--ok:#15803d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;line-height:1.6;font-size:15px}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 50px}
+header{background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;border-radius:14px;
+  padding:24px 28px;box-shadow:0 8px 22px rgba(22,163,74,.18)}
+header h1{margin:0 0 4px;font-size:22px}
+header p{margin:0;opacity:.95;font-size:13.5px}
+.meta{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.meta span{background:rgba(255,255,255,.18);padding:4px 11px;border-radius:18px;font-size:12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 22px;margin-top:18px;box-shadow:0 2px 8px rgba(15,23,42,.04)}
+h2{font-size:17px;margin:0 0 12px;padding-left:11px;border-left:4px solid var(--brand)}
+h3{font-size:15px;margin:16px 0 8px}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+@media(max-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+.card{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}
+.card .v{font-size:20px;font-weight:700;color:#0f172a}
+.card .l{font-size:12px;color:var(--muted);margin-top:2px}
+.card.over .v{color:var(--bad)} .card.ok .v{color:var(--ok)} .card.warn .v{color:var(--warn)}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:13px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left}
+th{background:#f1f5f9;color:#334155}
+.bar{background:#eef2f7;border-radius:6px;height:18px;overflow:hidden;position:relative;margin-top:3px}
+.bar span{display:block;height:100%;color:#fff;font-size:11px;text-align:right;padding-right:4px;line-height:18px}
+.chip{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;border-radius:8px;
+  padding:8px 12px;margin:6px 0;font-size:13.5px}
+.warn{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:8px;
+  padding:8px 12px;margin:8px 0;font-size:13.5px}
+.finding{border-radius:8px;padding:7px 11px;margin:5px 0;font-size:13.5px}
+.finding.ok{background:#f0fdf4;color:#166534;border:1px solid #bbf7d0}
+.finding.warn{background:#fffbeb;color:#92400e;border:1px solid #fde68a}
+.finding.bad{background:#fef2f2;color:#991b1b;border:1px solid #fecaca}
+.finding.info{background:#eff6ff;color:#1e40af;border:1px solid #bfdbfe}
+.advice{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:8px;font-size:13px}
+.viz{display:flex;gap:12px;align-items:center;background:#f8fafc;border:1px solid var(--line);
+  border-radius:9px;padding:10px 12px;margin:6px 0}
+.vstack{font-size:20px;letter-spacing:2px}
+.vtxt{font-size:13px}
+.swap{background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:9px 12px;margin:6px 0;font-size:13px}
+.tag{display:inline-block;background:#dcfce7;color:#15803d;border-radius:12px;padding:1px 8px;font-size:11px;margin-left:4px}
+.muted{color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
+</style></head>
+<body><div class="wrap">
+<header>
+  <h1>饮食分析报告</h1>
+  <p>AI 饮食管家 · 即时餐食评估</p>
+  <div class="meta">
+    <span>日期 2026-07-12</span>
+    <span>餐次：晚餐</span>
+    <span>本餐预算：600 kcal</span>
+  </div>
+</header>
+
+<section>
+  <h2>一、热量与营养素合计</h2>
+  <div class="cards">
+    <div class="card over"><div class="v">1395.0</div><div class="l">热量 kcal</div></div>
+    <div class="card"><div class="v">39.5g</div><div class="l">蛋白</div></div>
+    <div class="card"><div class="v">83.0g</div><div class="l">碳水</div></div>
+    <div class="card"><div class="v">98.4g</div><div class="l">脂肪</div></div>
+    <div class="card"><div class="v">2.4g</div><div class="l">膳食纤维</div></div>
+  </div>
+  <h3>宏量供能比</h3>
+  <div class="bar"><span style="width:11%;background:#3b82f6">11%</span></div>
+  <div class="bar"><span style="width:24%;background:#22c55e">24%</span></div>
+  <div class="bar"><span style="width:64%;background:#f59e0b">64%</span></div>
+  <p class="muted">蛋白 11% · 碳水 24% · 脂肪 64%（参考：蛋白 15~30% / 碳水 45~65% / 脂肪 20~35%）</p>
+</section>
+
+<section>
+  <h2>二、餐食明细</h2>
+  <table>
+    <tr><th>输入餐项</th><th>匹配食物</th><th>份量</th><th>热量</th><th>蛋白</th><th>碳水</th><th>脂肪</th></tr>
+    <tr><td>炒米粉 300 炒</td><td>炒米粉(炒)</td><td>300.0g</td><td>711.0</td><td>13.5</td><td>81.0</td><td>38.4</td></tr><tr><td>烤肉 200 烤</td><td>烤肉(肥)(烤)</td><td>200.0g</td><td>684.0</td><td>26.0</td><td>2.0</td><td>60.0</td></tr>
+  </table>
+  
+</section>
+
+<section>
+  <h2>三、膳食均衡评判</h2>
+  <div class='chip'>热量偏多：1395.0 kcal，超预算 600 kcal 约 132%，建议减油/减份量或下一餐清淡些。</div><div class='chip'>脂肪供能比 64% 偏高（&gt;40%），油/肥肉偏多，下次少油少肥。</div><div class='chip'>蛋白供能比 11% 偏低，这顿肉/蛋/豆不够，可加点瘦肉或蛋。</div><div class='chip'>膳食纤维仅 2.4g，蔬菜/全谷太少，建议配一份青菜或杂粮。</div>
+</section>
+
+<h3>份量可视化（拳头/掌心法，仅作直观估算）</h3><div class='viz'><div class='vtxt'><b>炒米粉 300 炒</b> ≈ 300g<br><span class='muted'>3.0个拳头(约一拳大小) + 1.0个平碗</span></div></div><div class='viz'><div class='vtxt'><b>烤肉 200 烤</b> ≈ 200g<br><span class='muted'>2.0个拳头(约一拳大小) + 0.7个平碗</span></div></div>
+<h3>针对「糖尿病 / 血糖管理」的硬阈值判定</h3><div class='finding bad'>[警告] 升糖负荷 GL 达 56.7，超过每餐 20 的警戒线，餐后血糖易飙升。建议减少精制米面、把主食换成糙米/燕麦/荞麦，并搭配蛋白+蔬菜延缓吸收。</div><div class='finding warn'>[注意] 含高 GI 食物（GI≥70）：炒米粉(炒)，升糖快，建议替换或减半并配菜。</div><div class='finding warn'>[注意] 膳食纤维仅 2.4g，对血糖/血压/肠道都不利，建议配一份青菜或杂粮。</div><div class='advice'><b>通用建议：</b><ul><li>主食优先低 GI：糙米、燕麦、荞麦、藜麦、全麦，替换白米/白面/米粉。</li><li>先吃菜和蛋白、后吃主食，或主食搭配大量蔬菜+优质蛋白，延缓升糖。</li><li>避开含糖饮料、甜点；水果选低 GI（莓类、苹果、樱桃、柚子）。</li><li>单餐 GL 建议 ≤20，高 GI 主食（白米饭、年糕、米粉）限量。</li></ul><p class='muted'>（阈值属参考级，不替代医生/营养师诊断）</p></div>
+<h3>食物互换推荐（侧重：稳血糖(降GI)）</h3><div class='chip'>当前餐项中暂无更优的同组替换可推荐（已是比较均衡的选择）。</div>
+
+<footer>本报告由 AI 饮食管家 Skill 生成，营养数据基于内置食物库（Atwater 系数 + 烹饪折算），仅供日常管理参考，不替代医生/营养师诊断。</footer>
+</div></body></html>
